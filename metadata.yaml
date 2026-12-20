@@ -1,0 +1,5 @@
+homepage: "https://primoposto.co.jp/service/realtime-email-cleaning/"
+documentation: "https://github.com/primo-posto/rev-lite-gtm-template#readme"
+versions:
+  - sha: 5a2dcd83e13bfc7164972fd4126fd16a7ed56e68
+    changeNotes: Initial release.
